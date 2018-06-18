@@ -14,4 +14,3 @@ the project description: 一款用于人们交流的一个论坛，论坛可以�
 
 organizatianal information:我们web工程小组成员。
 
-conclusion:我们的这个项目是可行的。
